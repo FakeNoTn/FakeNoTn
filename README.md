@@ -1,25 +1,26 @@
-# Muhammad Ahmad
+![Muhammad Ahmad — AI integration for web applications](assets/profile-header.png)
 
-I integrate AI into websites and web apps, from photo recognition in a meal tracker to retail forecasting in a store dashboard. My work includes a grocery dashboard backed by models I trained in NumPy and a terminal assistant that runs a quantized 4B model locally.
+I build web applications that put models to work. In CalTrack, a food photo becomes a meal estimate. In FreshMart, a store owner can explore demand and sales forecasts alongside business data.
 
-## Live sites and source code
+### CalTrack · Food recognition in the browser
+I connected a React meal journal to Gemini and USDA food search. The photo workflow handles structured model responses and retries alternative models when an endpoint is unavailable or rate-limited. Users can also log a meal manually and review their nutrition history.
 
-**Retail forecasting** — I trained demand and sales models using a source dataset of 1,017,209 retail records, then connected the service to an owner dashboard through FastAPI. [Live storefront](https://freshmart-eight-sand.vercel.app) | [FreshMart source](https://github.com/FakeNoTn/freshmart)
+[Try CalTrack](https://caltrack-wheat.vercel.app) · [Explore the source](https://github.com/FakeNoTn/caltrack) · [Read the Gemini integration](https://github.com/FakeNoTn/caltrack/blob/main/src/services/geminiService.ts)
 
-**Local model console** — A Python terminal interface for Qwen3 4B with microphone input, spoken replies and document export. The project brings llama.cpp, Faster-Whisper, Piper and Textual into one application.
+### FreshMart · Retail forecasting
+I built the storefront and owner dashboard, trained NumPy models for demand classification and sales regression, and connected them through FastAPI. The source training CSV contains **1,017,209 retail records**. The model repository includes feature preparation, training code and parameters for inference.
 
-**CalTrack** — A meal-logging app with photo-based estimates, food search and nutrition history. [Live app](https://caltrack-wheat.vercel.app) | [CalTrack source](https://github.com/FakeNoTn/caltrack)
+[Open FreshMart](https://freshmart-eight-sand.vercel.app) · [Storefront source](https://github.com/FakeNoTn/freshmart) · [Forecasting API](https://github.com/FakeNoTn/retail-forecast-api)
 
-**Resume builder** — A browser editor with printable A4 layouts, inline editing and PDF export. [Open the editor](https://resume-showcase-coral.vercel.app)
+### Local model console · Voice-enabled local inference
+A Python terminal interface runs quantized Qwen3 4B locally. Faster-Whisper handles microphone input, Piper speaks replies, and a conversation can be exported to Word.
 
-**Apex Printer** — A commercial printing storefront with an operations portal. [Visit Apex Printer](https://apex-commercial-printing.vercel.app/)
+[Explore the console](https://github.com/FakeNoTn/local-model-console)
+
+### More work
+- [Resume builder](https://resume-showcase-coral.vercel.app) — Editable A4 layouts, job-specific tailoring and PDF export.
+- [Apex Printer](https://apex-commercial-printing.vercel.app/) — Commercial printing storefront and operations portal.
+- [MathDerive](https://github.com/FakeNoTn/math-derive) — A symbolic math workbench that explains each step.
+- [Optimizer visualizer](https://github.com/FakeNoTn/optimizer-visualizer) — Compare Momentum and Adam on the same loss surface.
 
 Based in Lahore, Pakistan. Available for remote web application, dashboard and API integration projects.
-
-## Source code
-
-- [retail-forecast-api](https://github.com/FakeNoTn/retail-forecast-api)
-- [local-model-console](https://github.com/FakeNoTn/local-model-console)
-- [math-derive](https://github.com/FakeNoTn/math-derive)
-- [optimizer-visualizer](https://github.com/FakeNoTn/optimizer-visualizer)
-
